@@ -13,7 +13,11 @@ so all off the work in currently injected using a 3rd party plugin
 Usage
 -----
 ![]( https://github.com/fenderrex/flask-bootstrap-SBadmin2-jquary/blob/master/dashboard3new.gif)
-
+![]( https://github.com/fenderrex/flask-bootstrap-SBadmin2-jquary/blob/master/phash.png)
+![]( https://github.com/fenderrex/flask-bootstrap-SBadmin2-jquary/blob/master/settings.png)
+![]( https://github.com/fenderrex/flask-bootstrap-SBadmin2-jquary/blob/master/Instance%20methods.png)
+![]( https://github.com/fenderrex/flask-bootstrap-SBadmin2-jquary/blob/master/card%20video.png)
+![]( https://github.com/fenderrex/flask-bootstrap-SBadmin2-jquary/blob/master/stackoverflowAndAttributions.png)
 
 This makes some new templates available, containing blank pages that include all
 bootstrap resources, and have predefined blocks where you can put your content.
