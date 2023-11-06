@@ -13,10 +13,11 @@ so all off the work in currently injected using a 3rd party plugin
 Usage
 -----
 ![]( https://github.com/fenderrex/flask-bootstrap-SBadmin2-jquary/blob/master/dashboard3new.gif)
-
+-----
 Setup:
 -----
 ![]( https://github.com/fenderrex/flask-bootstrap-SBadmin2-jquary/blob/master/settings.png)
+-----
 TODO:
 -----
 ![]( https://github.com/fenderrex/flask-bootstrap-SBadmin2-jquary/blob/master/phash.png)
@@ -25,6 +26,7 @@ TODO:
 feature description:
 -----
 ![]( https://github.com/fenderrex/flask-bootstrap-SBadmin2-jquary/blob/master/card%20video.png)
+-----
 incomplete attributions list.
 -----
 ![]( https://github.com/fenderrex/flask-bootstrap-SBadmin2-jquary/blob/master/stackoverflowAndAttributions.png)
